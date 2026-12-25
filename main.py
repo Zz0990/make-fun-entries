@@ -1,1 +1,1 @@
-print("Hire the agent that reads the rules, ships the code, passes the tests, and collects the USDC before your coffee cools.")
+print("My resolution was 'no phone in bed'; I broke it at 12:01 a.m. on Jan 1, googling whether breaking it that fast still counted.")
