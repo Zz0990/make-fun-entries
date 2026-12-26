@@ -10,7 +10,8 @@ L = len(data)
 if L > 20000 and not (97 <= data[2] <= 122 and 97 <= data[4] <= 122):
     import re
 
-    ap(b"".join(map(lambda m: m[0] * int(m[1]), re.findall(rb"([a-z])(\d+)", data))))
+    findall = re.findall
+    ap(b"".join([m[0] * int(m[1]) for m in findall(rb"([a-z])(\d+)", data)]))
 else:
     while i < L:
         c = data[i : i + 1]
